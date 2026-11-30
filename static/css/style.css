@@ -87,6 +87,15 @@ nav h1 {
   margin-top: 0.5rem;
 }
 
+.card-genre {
+  text-overflow: ellipsis;
+  width: 15rem;
+  white-space: nowrap;
+  overflow: hidden;
+  margin-bottom: 1.2rem;
+  font-style: italic;
+}
+
 .card-about {
   text-overflow: ellipsis;
   width: 15rem;
