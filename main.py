@@ -11,9 +11,6 @@ def index():
     data = dbHandler.listGames()
     return render_template('/index.html', content=data)
 
-if __name__ == '__main__':
-  app.run(debug=True, host='0.0.0.0', port=5000)
-
 @app.route('/add.html', methods=['POST', 'GET'])
 def add():
     """
@@ -35,3 +32,7 @@ def add():
     else:
         # GET request - display empty form
         return render_template('/add.html')
+
+# LEAVE THE BELOW STATEMENT AT THE END, ADD ADDITIONAL FUNCTIONS AND CODE ABOVE
+if __name__ == '__main__':
+  app.run(debug=True, host='0.0.0.0', port=5000)

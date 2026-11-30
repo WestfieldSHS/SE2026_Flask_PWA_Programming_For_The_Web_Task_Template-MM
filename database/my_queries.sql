@@ -190,6 +190,17 @@ VALUES (
     "Nintendo Switch"
     ); 
 
+INSERT INTO games(name,hyperlink,about,image,developer,genre,platform) 
+VALUES (
+    "Marvel Tokon: Fighting Souls",
+    "https://opencritic.com/game/20101/marvel-tokon-fighting-souls",
+    "",
+    "https://img.opencritic.com/game/20101/HUMwq0xz.jpg",
+    "Arc System Works",
+    "shooter, single player sotry mode, online muliayer",
+    "PC, PlayStation 5, playstation 4"
+    ); 
+
 --  uses to delete a game if needed
 DELETE FROM games WHERE gameID = 8;
 -- adding a column to the games table to store the release date of each game. The release date is set to a default value of '2026-01-01' and is not nullable. Additionally, the release date for the game with gameID 1 is updated to '2023-06-01'.
