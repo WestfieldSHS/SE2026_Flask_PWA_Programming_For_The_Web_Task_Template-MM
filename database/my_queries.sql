@@ -212,17 +212,39 @@ VALUES (
     "pc, Xbox One, Xbox Series X/S"
     ); 
 
+
 INSERT INTO games(name,hyperlink,about,image,developer,genre,platform) 
 VALUES (
     "Marvel Tokon: Fighting Souls",
     "https://opencritic.com/game/20101/marvel-tokon-fighting-souls",
-    "",
+    "marvel tokon: fighting souls is a fighting game developed by arc system works. it features a single player story mode and an online multiplayer mode.",
     "https://img.opencritic.com/game/20101/HUMwq0xz.jpg",
     "Arc System Works",
     "shooter, single player sotry mode, online muliayer",
     "PC, PlayStation 5, playstation 4"
     ); 
 
+INSERT INTO games(name,hyperlink,about,image,developer,genre,platform) 
+VALUES (
+    "Dead Cells",
+    "https://opencritic.com/game/6386/dead-cells",
+    "dead cells is a roguelike action platformer game developed by motion twin. it features a single player story mode and an online multiplayer mode.",
+    "https://img.opencritic.com/game/6386/cqGXAA9w.jpg",
+    "Motion Twin",
+    "action, platformer, roguelike",
+    "PlayStation 4, Xbox One, PC, Nintendo Switch, Xbox Series X/S, PlayStation 5"
+    ); 
+
+INSERT INTO games(name,hyperlink,about,image,developer,genre,platform) 
+VALUES (
+    "ULTRAKILL",
+    "https://opencritic.com/game/19478/ultrakill",
+    "ultrakill is a fast-paced first-person shooter game developed by terry cavanagh. it features a single player story mode and an online multiplayer mode.",
+    "https://img.opencritic.com/game/19478/MO2l63Zv.jpg",
+    "Arsi  Patala, New Blood Interactive",
+    "shooter, single player story mode, online multiplayer",
+    "PC"
+    ); 
 --  uses to delete a game if needed
 DELETE FROM games WHERE gameID = 8;
 -- adding a column to the games table to store the release date of each game. The release date is set to a default value of '2026-01-01' and is not nullable. Additionally, the release date for the game with gameID 1 is updated to '2023-06-01'.
