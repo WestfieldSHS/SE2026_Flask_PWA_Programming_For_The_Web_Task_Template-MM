@@ -192,6 +192,28 @@ VALUES (
 
 INSERT INTO games(name,hyperlink,about,image,developer,genre,platform) 
 VALUES (
+    "Call of Duty: Modern Warfare 4",
+    "https://opencritic.com/game/20690/call-of-duty-modern-warfare-4",
+    "call of duty modern warfare 4 is a first person shooter game that is the latest installment in the call of duty franchise. It features a single player story mode and an online multiplayer mode.",
+    "https://img.opencritic.com/game/20690/qwiCZIPO.jpg",
+    "Activision",
+    "shooter, single player story mode, online multiplayer",
+    "PlayStation 5, Xbox Series X/S, pc"
+    ); 
+
+INSERT INTO games(name,hyperlink,about,image,developer,genre,platform) 
+VALUES (
+    "Halo Infinite",
+    "https://opencritic.com/game/12088/halo-infinite",
+    "halo infinite is a science fiction first person shooter game developed by 343 industries. It features a single player story mode and an online multiplayer mode.",
+    "https://img.opencritic.com/game/12088/AQWFQHs4.jpg",
+    "343 Industries, Xbox Game Studios",
+    "FPS, single player, open world, sci-fi action, shooter",
+    "pc, Xbox One, Xbox Series X/S"
+    ); 
+
+INSERT INTO games(name,hyperlink,about,image,developer,genre,platform) 
+VALUES (
     "Marvel Tokon: Fighting Souls",
     "https://opencritic.com/game/20101/marvel-tokon-fighting-souls",
     "",
