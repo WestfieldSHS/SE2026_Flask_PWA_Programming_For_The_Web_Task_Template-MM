@@ -5,7 +5,7 @@
         <img
             class="card-image"
             src="{{ row[4] }}"
-            alt="Product image for the {{ row[1] }} game."
+            alt="Product image for the {{ row[1] }}."
         />
         <h1 class="card-name">{{ row[1] }}</h1>
         <p class="card-genre">{{ row[6] }}</p>
@@ -13,6 +13,18 @@
         <a class="card-link" href="{{ row[2] }}"
             ><button class="btn">Read More</button></a
         >
+    <!-- </div>
+    <div class="big_card">
+        <img
+            class="big_card-image"
+            src="{{ row[4] }}"
+            alt="Product image for the {{ row[1] }}."
+        />
+        <h1 class="card-name">{{ row[1] }}</h1>
+        <p class="card-genre">{{ row[6] }}</p>
+        <p class="card-about">{{ row[3] }}</p>
+        <a class="card-link" href="{{ row[2] }}"
+            ><button class="btn">Read More</button></a -->
     </div>
     {% endfor %}
 </div>
