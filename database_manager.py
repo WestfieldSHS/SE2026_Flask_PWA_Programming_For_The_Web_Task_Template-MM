@@ -29,3 +29,9 @@ def insertContact(email, name):
 
     con.commit()
     con.close()
+
+def listExtensionByLanguage(language):
+    with sql.connect("database/data_source.db") as con:
+        cur = con.cursor()
+        data = cur.execute("SELECT * FROM extension WHERE language = ?", (language,)).fetchall()
+    return data
