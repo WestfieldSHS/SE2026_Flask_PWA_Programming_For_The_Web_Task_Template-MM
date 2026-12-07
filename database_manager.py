@@ -30,8 +30,8 @@ def insertContact(email, name):
     con.commit()
     con.close()
 
-def listExtensionByLanguage(language):
+def listGamesbyDeveloper(developer):
     with sql.connect("database/data_source.db") as con:
         cur = con.cursor()
-        data = cur.execute("SELECT * FROM extension WHERE language = ?", (language,)).fetchall()
+        data = cur.execute("SELECT * FROM games WHERE developer = ?", (developer,)).fetchall()
     return data
